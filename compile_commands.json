@@ -1,0 +1,34 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/clang++",
+      "-O3",
+      "-I.",
+      "-g",
+      "-fsanitize=address",
+      "-c",
+      "-o",
+      "build/main.o",
+      "main.cpp"
+    ],
+    "directory": "/home/user/works/lexer-cpp",
+    "file": "/home/user/works/lexer-cpp/main.cpp",
+    "output": "/home/user/works/lexer-cpp/build/main.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/clang++",
+      "-O3",
+      "-I.",
+      "-g",
+      "-fsanitize=address",
+      "-c",
+      "-o",
+      "build/input.o",
+      "input.cpp"
+    ],
+    "directory": "/home/user/works/lexer-cpp",
+    "file": "/home/user/works/lexer-cpp/input.cpp",
+    "output": "/home/user/works/lexer-cpp/build/input.o"
+  }
+]

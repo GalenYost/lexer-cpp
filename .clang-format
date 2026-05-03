@@ -1,0 +1,6 @@
+IndentWidth: 4
+AllowShortFunctionsOnASingleLine: All
+AllowShortIfStatementsOnASingleLine: All
+AllowShortLoopsOnASingleLine: true
+AllowShortCaseLabels: true
+AllowShortBlocksOnASingleLine: Always
